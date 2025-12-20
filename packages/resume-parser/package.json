@@ -1,0 +1,30 @@
+{
+  "name": "@repo/resume-parser",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./dist/index.js",
+    "./read-pdf": "./dist/read-pdf.js"
+  },
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "check-types": "tsc --noEmit",
+    "lint": "eslint src --max-warnings 0"
+  },
+  "devDependencies": {
+    "@repo/eslint-config": "*",
+    "@repo/typescript-config": "*",
+    "@types/node": "^22.15.30",
+    "eslint": "^9.33.0",
+    "typescript": "5.9.2"
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.11.2",
+    "pdfjs": "^2.5.4",
+    "pdfjs-dist": "^5.4.449",
+    "react-redux": "^9.2.0"
+  }
+}
