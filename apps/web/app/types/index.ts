@@ -46,6 +46,7 @@ export type CreateApplicant = z.infer<typeof createApplicantSchema>;
 export type ApplicantInfo = {
   tenantId: string;
   candidateId: string;
+  firstName: string;
   middleName?: string;
   lastName: string;
   title?: string;
@@ -59,6 +60,9 @@ export type ApplicantInfo = {
   addresses: Address[];
   location?: string;
   created: Date;
+  createdBy: string;
+  lastModified?: Date;
+  modifiedBy?: string;
 };
 
 export type PagedResult<T> = {

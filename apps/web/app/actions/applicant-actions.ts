@@ -14,4 +14,9 @@ export async function getApplicants(tenantId: string, page: number, pageSize: nu
   return await fetchWrapper.get(`/api/applicant/applicants/${tenantId}/${page}/${pageSize}`);
 }
 
+export async function getApplicant(applicantId: string): Promise<ApplicantInfo>{
+  return await fetchWrapper.get(`/api/applicant/${applicantId}`);
+}
+
+
  
