@@ -7,13 +7,14 @@
   --font-geist-mono: 'Geist Mono', monospace;
 }
 
-@custom-variant dark (&:where(.dark, .dark *));
-
-/* When next-themes adds `.dark` to <html>, override the theme vars */
-.dark {
-  --background: #0a0a0a;
-  --foreground: #ededed;
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
 }
+
+@custom-variant dark (&:where(.dark, .dark *));
 
 body {
   background: var(--background);
